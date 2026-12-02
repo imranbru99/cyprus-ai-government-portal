@@ -1,0 +1,972 @@
+{
+  "name": "Cyprus",
+  "slug": "cyprus",
+  "iso2": "CY",
+  "accent": "#D57800",
+  "capital": "Nicosia",
+  "officialName": "Κυπριακή Δημοκρατία",
+  "tagline": "Nicosia ministries of the Republic of Cyprus under President Christodoulides.",
+  "population": "About 1.2 million",
+  "departmentsOnline": 17,
+  "languages": [
+    "Greek",
+    "Turkish",
+    "English"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Christodoulides' Council of Ministers plus the Cypriot deputy ministries.",
+    "District, municipality and quarter of the Republic of Cyprus.",
+    "GESY, shipping and the digital-policy deputy ministry stay separate."
+  ],
+  "priorityServices": [
+    "foreign",
+    "interior",
+    "finance",
+    "energy",
+    "labour",
+    "agriculture"
+  ],
+  "nationalFocus": "File health questions through GESY and the health minister, and school questions through the education ministry.",
+  "geo": {
+    "levels": [
+      "Επαρχία (District)",
+      "Δήμος ή κοινότητα",
+      "Ενορία"
+    ],
+    "regions": [
+      {
+        "name": "Nicosia",
+        "districts": [
+          {
+            "name": "Nicosia",
+            "areas": [
+              "Strovolos",
+              "Engomi",
+              "Agios Dometios",
+              "Lakatamia"
+            ]
+          },
+          {
+            "name": "Dali",
+            "areas": [
+              "Dali",
+              "Potamia"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Limassol",
+        "districts": [
+          {
+            "name": "Limassol",
+            "areas": [
+              "Mesa Geitonia",
+              "Agios Athanasios",
+              "Germasogeia"
+            ]
+          },
+          {
+            "name": "Ypsonas",
+            "areas": [
+              "Ypsonas",
+              "Trachoni"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Larnaca",
+        "districts": [
+          {
+            "name": "Larnaca",
+            "areas": [
+              "Skala",
+              "Chrysopolitissa",
+              "Sotiros"
+            ]
+          },
+          {
+            "name": "Aradippou",
+            "areas": [
+              "Aradippou",
+              "Kalo Chorio"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Paphos",
+        "districts": [
+          {
+            "name": "Paphos",
+            "areas": [
+              "Ktima",
+              "Kato Paphos"
+            ]
+          },
+          {
+            "name": "Polis Chrysochous",
+            "areas": [
+              "Polis",
+              "Latchi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Famagusta",
+        "districts": [
+          {
+            "name": "Paralimni",
+            "areas": [
+              "Paralimni",
+              "Deryneia"
+            ]
+          },
+          {
+            "name": "Ayia Napa",
+            "areas": [
+              "Ayia Napa",
+              "Sotira"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The president of the Republic of Cyprus is both head of state and head of government and appoints the Council of Ministers.",
+  "executive": "President Nikos Christodoulides has led the Republic of Cyprus since 1 March 2023 and remains in office. The Republic's government is the one recognised here, not the administration in the north. Verified 2 December 2026 against the English Wikipedia list of current heads of state and government (last edited 30 November 2026) and the cabinet page cited below.",
+  "repoDescription": "Republic of Cyprus services under President Nikos Christodoulides: GESY and the health ministry, education, the shipping deputy ministry and TAXISnet finance, from Nicosia to the districts.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Christodoulides_government",
+    "https://www.gov.cy/"
+  ],
+  "ministries": [
+    {
+      "slug": "foreign",
+      "name": "Υπουργείο Εξωτερικών (Ministry of Foreign Affairs)",
+      "description": "Υπουργείο Εξωτερικών (Ministry of Foreign Affairs) is the desk residents of Κυπριακή Δημοκρατία use for Cypriot passport, Apostille, and Consular registration. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Cypriot passport",
+          "description": "Cypriot passport is a live service of Υπουργείο Εξωτερικών (Ministry of Foreign Affairs). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Apostille",
+          "description": "Apostille is a live service of Υπουργείο Εξωτερικών (Ministry of Foreign Affairs). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Consular registration",
+          "description": "Consular registration is a live service of Υπουργείο Εξωτερικών (Ministry of Foreign Affairs). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Cypriot passport file was sent back because the name on the form does not match the civil register used by Υπουργείο Εξωτερικών (Ministry of Foreign Affairs).",
+        "The receipt for Apostille is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Consular registration without travelling twice."
+      ],
+      "documentTips": [
+        "For Cypriot passport, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Apostille, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cypriot passport",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Εξωτερικών (Ministry of Foreign Affairs). Ask whether Cypriot passport is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Cypriot passport with the name and date already held for Apostille."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Consular registration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Υπουργείο Εσωτερικών (Ministry of the Interior)",
+      "description": "Υπουργείο Εσωτερικών (Ministry of the Interior) is the desk residents of Κυπριακή Δημοκρατία use for Civil-registry certificate, Municipality grant file, and Change of address. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Home",
+      "services": [
+        {
+          "name": "Civil-registry certificate",
+          "description": "Civil-registry certificate is a live service of Υπουργείο Εσωτερικών (Ministry of the Interior). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Municipality grant file",
+          "description": "Municipality grant file is a live service of Υπουργείο Εσωτερικών (Ministry of the Interior). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Change of address",
+          "description": "Change of address is a live service of Υπουργείο Εσωτερικών (Ministry of the Interior). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Civil-registry certificate file was sent back because the name on the form does not match the civil register used by Υπουργείο Εσωτερικών (Ministry of the Interior).",
+        "The receipt for Municipality grant file is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Change of address without travelling twice."
+      ],
+      "documentTips": [
+        "For Civil-registry certificate, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Municipality grant file, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Civil-registry certificate",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Εσωτερικών (Ministry of the Interior). Ask whether Civil-registry certificate is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Civil-registry certificate with the name and date already held for Municipality grant file."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Change of address."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "name": "Υπουργείο Οικονομικών (Ministry of Finance)",
+      "description": "Υπουργείο Οικονομικών (Ministry of Finance) is the desk residents of Κυπριακή Δημοκρατία use for TAXISnet return, Tax clearance certificate, and Social-insurance contribution record. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Banknote",
+      "services": [
+        {
+          "name": "TAXISnet return",
+          "description": "TAXISnet return is a live service of Υπουργείο Οικονομικών (Ministry of Finance). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Tax clearance certificate",
+          "description": "Tax clearance certificate is a live service of Υπουργείο Οικονομικών (Ministry of Finance). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Social-insurance contribution record",
+          "description": "Social-insurance contribution record is a live service of Υπουργείο Οικονομικών (Ministry of Finance). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A TAXISnet return file was sent back because the name on the form does not match the civil register used by Υπουργείο Οικονομικών (Ministry of Finance).",
+        "The receipt for Tax clearance certificate is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Social-insurance contribution record without travelling twice."
+      ],
+      "documentTips": [
+        "For TAXISnet return, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Tax clearance certificate, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File TAXISnet return",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Οικονομικών (Ministry of Finance). Ask whether TAXISnet return is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for TAXISnet return with the name and date already held for Tax clearance certificate."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Social-insurance contribution record."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "energy",
+      "name": "Υπουργείο Ενέργειας, Εμπορίου και Βιομηχανίας (Energy, Commerce and Industry)",
+      "description": "Υπουργείο Ενέργειας, Εμπορίου και Βιομηχανίας (Energy, Commerce and Industry) is the desk residents of Κυπριακή Δημοκρατία use for Company registration at the Registrar, Energy-project licence, and Consumer complaint. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Zap",
+      "services": [
+        {
+          "name": "Company registration at the Registrar",
+          "description": "Company registration at the Registrar is a live service of Υπουργείο Ενέργειας, Εμπορίου και Βιομηχανίας (Energy, Commerce and Industry). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Energy-project licence",
+          "description": "Energy-project licence is a live service of Υπουργείο Ενέργειας, Εμπορίου και Βιομηχανίας (Energy, Commerce and Industry). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Consumer complaint",
+          "description": "Consumer complaint is a live service of Υπουργείο Ενέργειας, Εμπορίου και Βιομηχανίας (Energy, Commerce and Industry). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Company registration at the Registrar file was sent back because the name on the form does not match the civil register used by Υπουργείο Ενέργειας, Εμπορίου και Βιομηχανίας (Energy, Commerce and Industry).",
+        "The receipt for Energy-project licence is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Consumer complaint without travelling twice."
+      ],
+      "documentTips": [
+        "For Company registration at the Registrar, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Energy-project licence, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Company registration at the Registrar",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Ενέργειας, Εμπορίου και Βιομηχανίας (Energy, Commerce and Industry). Ask whether Company registration at the Registrar is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Company registration at the Registrar with the name and date already held for Energy-project licence."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Consumer complaint."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour",
+      "name": "Υπουργείο Εργασίας και Κοινωνικών Ασφαλίσεων (Labour and Social Insurance)",
+      "description": "Υπουργείο Εργασίας και Κοινωνικών Ασφαλίσεων (Labour and Social Insurance) is the desk residents of Κυπριακή Δημοκρατία use for Social-insurance registration, Unemployment benefit claim, and Workplace inspection report. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "Social-insurance registration",
+          "description": "Social-insurance registration is a live service of Υπουργείο Εργασίας και Κοινωνικών Ασφαλίσεων (Labour and Social Insurance). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Unemployment benefit claim",
+          "description": "Unemployment benefit claim is a live service of Υπουργείο Εργασίας και Κοινωνικών Ασφαλίσεων (Labour and Social Insurance). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Workplace inspection report",
+          "description": "Workplace inspection report is a live service of Υπουργείο Εργασίας και Κοινωνικών Ασφαλίσεων (Labour and Social Insurance). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Social-insurance registration file was sent back because the name on the form does not match the civil register used by Υπουργείο Εργασίας και Κοινωνικών Ασφαλίσεων (Labour and Social Insurance).",
+        "The receipt for Unemployment benefit claim is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Workplace inspection report without travelling twice."
+      ],
+      "documentTips": [
+        "For Social-insurance registration, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Unemployment benefit claim, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Social-insurance registration",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Εργασίας και Κοινωνικών Ασφαλίσεων (Labour and Social Insurance). Ask whether Social-insurance registration is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Social-insurance registration with the name and date already held for Unemployment benefit claim."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Workplace inspection report."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Υπουργείο Γεωργίας, Αγροτικής Ανάπτυξης και Περιβάλλοντος (Agriculture and Environment)",
+      "description": "Υπουργείο Γεωργίας, Αγροτικής Ανάπτυξης και Περιβάλλοντος (Agriculture and Environment) is the desk residents of Κυπριακή Δημοκρατία use for CAP payment claim, Water-permit file, and Environmental opinion. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Leaf",
+      "services": [
+        {
+          "name": "CAP payment claim",
+          "description": "CAP payment claim is a live service of Υπουργείο Γεωργίας, Αγροτικής Ανάπτυξης και Περιβάλλοντος (Agriculture and Environment). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Water-permit file",
+          "description": "Water-permit file is a live service of Υπουργείο Γεωργίας, Αγροτικής Ανάπτυξης και Περιβάλλοντος (Agriculture and Environment). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Environmental opinion",
+          "description": "Environmental opinion is a live service of Υπουργείο Γεωργίας, Αγροτικής Ανάπτυξης και Περιβάλλοντος (Agriculture and Environment). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A CAP payment claim file was sent back because the name on the form does not match the civil register used by Υπουργείο Γεωργίας, Αγροτικής Ανάπτυξης και Περιβάλλοντος (Agriculture and Environment).",
+        "The receipt for Water-permit file is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Environmental opinion without travelling twice."
+      ],
+      "documentTips": [
+        "For CAP payment claim, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Water-permit file, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File CAP payment claim",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Γεωργίας, Αγροτικής Ανάπτυξης και Περιβάλλοντος (Agriculture and Environment). Ask whether CAP payment claim is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for CAP payment claim with the name and date already held for Water-permit file."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Environmental opinion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "education",
+      "name": "Υπουργείο Παιδείας, Αθλητισμού και Νεολαίας (Education, Sport and Youth)",
+      "description": "Υπουργείο Παιδείας, Αθλητισμού και Νεολαίας (Education, Sport and Youth) is the desk residents of Κυπριακή Δημοκρατία use for Public-school enrolment, Pancyprian examination entry, and Student grant file. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "GraduationCap",
+      "role": "education",
+      "services": [
+        {
+          "name": "Public-school enrolment",
+          "description": "Public-school enrolment is a live service of Υπουργείο Παιδείας, Αθλητισμού και Νεολαίας (Education, Sport and Youth). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Pancyprian examination entry",
+          "description": "Pancyprian examination entry is a live service of Υπουργείο Παιδείας, Αθλητισμού και Νεολαίας (Education, Sport and Youth). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Student grant file",
+          "description": "Student grant file is a live service of Υπουργείο Παιδείας, Αθλητισμού και Νεολαίας (Education, Sport and Youth). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Public-school enrolment file was sent back because the name on the form does not match the civil register used by Υπουργείο Παιδείας, Αθλητισμού και Νεολαίας (Education, Sport and Youth).",
+        "The receipt for Pancyprian examination entry is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Student grant file without travelling twice."
+      ],
+      "documentTips": [
+        "For Public-school enrolment, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Pancyprian examination entry, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Public-school enrolment",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Παιδείας, Αθλητισμού και Νεολαίας (Education, Sport and Youth). Ask whether Public-school enrolment is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Public-school enrolment with the name and date already held for Pancyprian examination entry."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Student grant file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Υπουργείο Δικαιοσύνης και Δημοσίας Τάξεως (Justice and Public Order)",
+      "description": "Υπουργείο Δικαιοσύνης και Δημοσίας Τάξεως (Justice and Public Order) is the desk residents of Κυπριακή Δημοκρατία use for Criminal-record certificate, Police report number, and Legal-aid application. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Scale",
+      "services": [
+        {
+          "name": "Criminal-record certificate",
+          "description": "Criminal-record certificate is a live service of Υπουργείο Δικαιοσύνης και Δημοσίας Τάξεως (Justice and Public Order). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Police report number",
+          "description": "Police report number is a live service of Υπουργείο Δικαιοσύνης και Δημοσίας Τάξεως (Justice and Public Order). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Legal-aid application",
+          "description": "Legal-aid application is a live service of Υπουργείο Δικαιοσύνης και Δημοσίας Τάξεως (Justice and Public Order). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Criminal-record certificate file was sent back because the name on the form does not match the civil register used by Υπουργείο Δικαιοσύνης και Δημοσίας Τάξεως (Justice and Public Order).",
+        "The receipt for Police report number is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Legal-aid application without travelling twice."
+      ],
+      "documentTips": [
+        "For Criminal-record certificate, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Police report number, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Criminal-record certificate",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Δικαιοσύνης και Δημοσίας Τάξεως (Justice and Public Order). Ask whether Criminal-record certificate is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Criminal-record certificate with the name and date already held for Police report number."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Legal-aid application."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "defence",
+      "name": "Υπουργείο Άμυνας (Ministry of Defence)",
+      "description": "Υπουργείο Άμυνας (Ministry of Defence) is the desk residents of Κυπριακή Δημοκρατία use for National Guard call-up, Reserve update, and Exemption file. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "National Guard call-up",
+          "description": "National Guard call-up is a live service of Υπουργείο Άμυνας (Ministry of Defence). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Reserve update",
+          "description": "Reserve update is a live service of Υπουργείο Άμυνας (Ministry of Defence). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Exemption file",
+          "description": "Exemption file is a live service of Υπουργείο Άμυνας (Ministry of Defence). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A National Guard call-up file was sent back because the name on the form does not match the civil register used by Υπουργείο Άμυνας (Ministry of Defence).",
+        "The receipt for Reserve update is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Exemption file without travelling twice."
+      ],
+      "documentTips": [
+        "For National Guard call-up, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Reserve update, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File National Guard call-up",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Άμυνας (Ministry of Defence). Ask whether National Guard call-up is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for National Guard call-up with the name and date already held for Reserve update."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Exemption file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transport",
+      "name": "Υπουργείο Μεταφορών, Επικοινωνιών και Έργων (Transport, Communications and Works)",
+      "description": "Υπουργείο Μεταφορών, Επικοινωνιών και Έργων (Transport, Communications and Works) is the desk residents of Κυπριακή Δημοκρατία use for Driving-licence renewal at the Road Transport Department, Vehicle logbook, and Building permit. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Bus",
+      "services": [
+        {
+          "name": "Driving-licence renewal at the Road Transport Department",
+          "description": "Driving-licence renewal at the Road Transport Department is a live service of Υπουργείο Μεταφορών, Επικοινωνιών και Έργων (Transport, Communications and Works). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Vehicle logbook",
+          "description": "Vehicle logbook is a live service of Υπουργείο Μεταφορών, Επικοινωνιών και Έργων (Transport, Communications and Works). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Building permit",
+          "description": "Building permit is a live service of Υπουργείο Μεταφορών, Επικοινωνιών και Έργων (Transport, Communications and Works). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Driving-licence renewal at the Road Transport Department file was sent back because the name on the form does not match the civil register used by Υπουργείο Μεταφορών, Επικοινωνιών και Έργων (Transport, Communications and Works).",
+        "The receipt for Vehicle logbook is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Building permit without travelling twice."
+      ],
+      "documentTips": [
+        "For Driving-licence renewal at the Road Transport Department, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Vehicle logbook, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Driving-licence renewal at the Road Transport Department",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Μεταφορών, Επικοινωνιών και Έργων (Transport, Communications and Works). Ask whether Driving-licence renewal at the Road Transport Department is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Driving-licence renewal at the Road Transport Department with the name and date already held for Vehicle logbook."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Building permit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "health",
+      "name": "Υπουργείο Υγείας (Ministry of Health)",
+      "description": "Υπουργείο Υγείας (Ministry of Health) is the desk residents of Κυπριακή Δημοκρατία use for GESY beneficiary enrolment, GESY personal doctor, and Vaccination record. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HeartPulse",
+      "role": "health",
+      "services": [
+        {
+          "name": "GESY beneficiary enrolment",
+          "description": "GESY beneficiary enrolment is a live service of Υπουργείο Υγείας (Ministry of Health). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "GESY personal doctor",
+          "description": "GESY personal doctor is a live service of Υπουργείο Υγείας (Ministry of Health). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Vaccination record",
+          "description": "Vaccination record is a live service of Υπουργείο Υγείας (Ministry of Health). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A GESY beneficiary enrolment file was sent back because the name on the form does not match the civil register used by Υπουργείο Υγείας (Ministry of Health).",
+        "The receipt for GESY personal doctor is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Vaccination record without travelling twice."
+      ],
+      "documentTips": [
+        "For GESY beneficiary enrolment, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For GESY personal doctor, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File GESY beneficiary enrolment",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Υγείας (Ministry of Health). Ask whether GESY beneficiary enrolment is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for GESY beneficiary enrolment with the name and date already held for GESY personal doctor."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Vaccination record."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "shipping",
+      "name": "Υφυπουργείο Ναυτιλίας (Deputy Ministry of Shipping)",
+      "description": "Υφυπουργείο Ναυτιλίας (Deputy Ministry of Shipping) is the desk residents of Κυπριακή Δημοκρατία use for Ship registration, Seafarer book, and Maritime company file. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Anchor",
+      "services": [
+        {
+          "name": "Ship registration",
+          "description": "Ship registration is a live service of Υφυπουργείο Ναυτιλίας (Deputy Ministry of Shipping). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Seafarer book",
+          "description": "Seafarer book is a live service of Υφυπουργείο Ναυτιλίας (Deputy Ministry of Shipping). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Maritime company file",
+          "description": "Maritime company file is a live service of Υφυπουργείο Ναυτιλίας (Deputy Ministry of Shipping). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Ship registration file was sent back because the name on the form does not match the civil register used by Υφυπουργείο Ναυτιλίας (Deputy Ministry of Shipping).",
+        "The receipt for Seafarer book is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Maritime company file without travelling twice."
+      ],
+      "documentTips": [
+        "For Ship registration, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Seafarer book, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Ship registration",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υφυπουργείο Ναυτιλίας (Deputy Ministry of Shipping). Ask whether Ship registration is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Ship registration with the name and date already held for Seafarer book."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Maritime company file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tourism",
+      "name": "Υφυπουργείο Τουρισμού (Deputy Ministry of Tourism)",
+      "description": "Υφυπουργείο Τουρισμού (Deputy Ministry of Tourism) is the desk residents of Κυπριακή Δημοκρατία use for Hotel classification, Tourist-licence file, and CTO grant. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Plane",
+      "services": [
+        {
+          "name": "Hotel classification",
+          "description": "Hotel classification is a live service of Υφυπουργείο Τουρισμού (Deputy Ministry of Tourism). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Tourist-licence file",
+          "description": "Tourist-licence file is a live service of Υφυπουργείο Τουρισμού (Deputy Ministry of Tourism). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "CTO grant",
+          "description": "CTO grant is a live service of Υφυπουργείο Τουρισμού (Deputy Ministry of Tourism). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Hotel classification file was sent back because the name on the form does not match the civil register used by Υφυπουργείο Τουρισμού (Deputy Ministry of Tourism).",
+        "The receipt for Tourist-licence file is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts CTO grant without travelling twice."
+      ],
+      "documentTips": [
+        "For Hotel classification, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Tourist-licence file, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Hotel classification",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υφυπουργείο Τουρισμού (Deputy Ministry of Tourism). Ask whether Hotel classification is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Hotel classification with the name and date already held for Tourist-licence file."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about CTO grant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital",
+      "name": "Υφυπουργείο Έρευνας, Καινοτομίας και Ψηφιακής Πολιτικής (Research, Innovation and Digital Policy)",
+      "description": "Υφυπουργείο Έρευνας, Καινοτομίας και Ψηφιακής Πολιτικής (Research, Innovation and Digital Policy) is the desk residents of Κυπριακή Δημοκρατία use for gov.cy digital identity, Research call, and Spectrum file. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Radio",
+      "services": [
+        {
+          "name": "gov.cy digital identity",
+          "description": "gov.cy digital identity is a live service of Υφυπουργείο Έρευνας, Καινοτομίας και Ψηφιακής Πολιτικής (Research, Innovation and Digital Policy). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Research call",
+          "description": "Research call is a live service of Υφυπουργείο Έρευνας, Καινοτομίας και Ψηφιακής Πολιτικής (Research, Innovation and Digital Policy). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Spectrum file",
+          "description": "Spectrum file is a live service of Υφυπουργείο Έρευνας, Καινοτομίας και Ψηφιακής Πολιτικής (Research, Innovation and Digital Policy). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A gov.cy digital identity file was sent back because the name on the form does not match the civil register used by Υφυπουργείο Έρευνας, Καινοτομίας και Ψηφιακής Πολιτικής (Research, Innovation and Digital Policy).",
+        "The receipt for Research call is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Spectrum file without travelling twice."
+      ],
+      "documentTips": [
+        "For gov.cy digital identity, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Research call, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File gov.cy digital identity",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υφυπουργείο Έρευνας, Καινοτομίας και Ψηφιακής Πολιτικής (Research, Innovation and Digital Policy). Ask whether gov.cy digital identity is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for gov.cy digital identity with the name and date already held for Research call."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Spectrum file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "welfare",
+      "name": "Υφυπουργείο Κοινωνικής Πρόνοιας (Deputy Ministry of Social Welfare)",
+      "description": "Υφυπουργείο Κοινωνικής Πρόνοιας (Deputy Ministry of Social Welfare) is the desk residents of Κυπριακή Δημοκρατία use for Guaranteed minimum income, Child benefit, and Disability assessment. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HandHeart",
+      "services": [
+        {
+          "name": "Guaranteed minimum income",
+          "description": "Guaranteed minimum income is a live service of Υφυπουργείο Κοινωνικής Πρόνοιας (Deputy Ministry of Social Welfare). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Child benefit",
+          "description": "Child benefit is a live service of Υφυπουργείο Κοινωνικής Πρόνοιας (Deputy Ministry of Social Welfare). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Disability assessment",
+          "description": "Disability assessment is a live service of Υφυπουργείο Κοινωνικής Πρόνοιας (Deputy Ministry of Social Welfare). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Guaranteed minimum income file was sent back because the name on the form does not match the civil register used by Υφυπουργείο Κοινωνικής Πρόνοιας (Deputy Ministry of Social Welfare).",
+        "The receipt for Child benefit is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Disability assessment without travelling twice."
+      ],
+      "documentTips": [
+        "For Guaranteed minimum income, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Child benefit, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Guaranteed minimum income",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υφυπουργείο Κοινωνικής Πρόνοιας (Deputy Ministry of Social Welfare). Ask whether Guaranteed minimum income is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Guaranteed minimum income with the name and date already held for Child benefit."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Disability assessment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "culture",
+      "name": "Υφυπουργείο Πολιτισμού (Deputy Ministry of Culture)",
+      "description": "Υφυπουργείο Πολιτισμού (Deputy Ministry of Culture) is the desk residents of Κυπριακή Δημοκρατία use for Cultural grant, Heritage listing, and Artist register. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "BookOpen",
+      "services": [
+        {
+          "name": "Cultural grant",
+          "description": "Cultural grant is a live service of Υφυπουργείο Πολιτισμού (Deputy Ministry of Culture). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Heritage listing",
+          "description": "Heritage listing is a live service of Υφυπουργείο Πολιτισμού (Deputy Ministry of Culture). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Artist register",
+          "description": "Artist register is a live service of Υφυπουργείο Πολιτισμού (Deputy Ministry of Culture). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Cultural grant file was sent back because the name on the form does not match the civil register used by Υφυπουργείο Πολιτισμού (Deputy Ministry of Culture).",
+        "The receipt for Heritage listing is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Artist register without travelling twice."
+      ],
+      "documentTips": [
+        "For Cultural grant, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Heritage listing, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cultural grant",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υφυπουργείο Πολιτισμού (Deputy Ministry of Culture). Ask whether Cultural grant is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Cultural grant with the name and date already held for Heritage listing."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Artist register."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "migration",
+      "name": "Υφυπουργείο Μετανάστευσης (Deputy Ministry of Migration)",
+      "description": "Υφυπουργείο Μετανάστευσης (Deputy Ministry of Migration) is the desk residents of Κυπριακή Δημοκρατία use for Άδεια παραμονής, Asylum registration number, and Migration-status certificate. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Άδεια παραμονής",
+          "description": "Άδεια παραμονής is a live service of Υφυπουργείο Μετανάστευσης (Deputy Ministry of Migration). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Asylum registration number",
+          "description": "Asylum registration number is a live service of Υφυπουργείο Μετανάστευσης (Deputy Ministry of Migration). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Migration-status certificate",
+          "description": "Migration-status certificate is a live service of Υφυπουργείο Μετανάστευσης (Deputy Ministry of Migration). The counter in Κυπριακή Δημοκρατία records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Άδεια παραμονής file was sent back because the name on the form does not match the civil register used by Υφυπουργείο Μετανάστευσης (Deputy Ministry of Migration).",
+        "The receipt for Asylum registration number is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Migration-status certificate without travelling twice."
+      ],
+      "documentTips": [
+        "For Άδεια παραμονής, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Asylum registration number, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Άδεια παραμονής",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υφυπουργείο Μετανάστευσης (Deputy Ministry of Migration). Ask whether Άδεια παραμονής is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Άδεια παραμονής with the name and date already held for Asylum registration number."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Migration-status certificate."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
